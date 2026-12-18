@@ -10,6 +10,8 @@
 > **Finalist — 2026 Global FinTech Hackcelerator, Singapore FinTech Festival**  
 > Selected for Julius Baer's challenge on private banking for digitally native high-net-worth clients. [Official MAS announcement](https://www.mas.gov.sg/news/media-releases/2026/mas-announces-finalists-for-the-2026-global-fintech-hackcelerator-and-fintech-excellence-awards) · [Annex A finalist listing](https://www.mas.gov.sg/-/media/mas-media-library/news/media-releases/2026/annex-a---about-global-fintech-hackcelerator-2026.pdf)
 
+**For developers** · [Pantheon Research Lab](https://github.com/0xjacobzhao-byte/pantheon-research-buidl-quests-2026) offers open-source examples for comparing financial AI responses on shared evidence. The core research engines, proprietary models and production platform remain closed source.
+
 ## What we build
 
 Investment researchers have access to abundant financial information, but a defensible investment view requires more than aggregating data or asking a language model for a recommendation. Market context, business quality, valuation, timing, evidence reliability and research uncertainty have to be considered together.
