@@ -43,13 +43,6 @@ A research conclusion is not a guarantee of investment performance. Validation r
 
 The live application is the authoritative entry point for current research features: [pantheon-research.com](https://pantheon-research.com/).
 
-Earlier public-safe prototypes:
-
-- [BUIDL Quests 2026](https://github.com/0xjacobzhao-byte/pantheon-research-buidl-quests-2026)
-- [Gemini Hackathon](https://github.com/0xjacobzhao-byte/pantheon-research-gemini-hackathon)
-- [Qwen Hackathon](https://github.com/0xjacobzhao-byte/pantheon-research-qwen-hackathon)
-
-These are historical demonstrations, not the maintained production platform.
 
 ## Repository scope
 
