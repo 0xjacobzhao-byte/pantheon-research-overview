@@ -1,52 +1,158 @@
 <div align="center">
-  <img src="assets/pantheon.webp" alt="Pantheon Research" width="110" />
+  <img src="assets/pantheon.webp" alt="Pantheon Research" width="104" />
   <h1>Pantheon Research · 睿博研究</h1>
-  <h3>A Governed AI Research System for Global Markets</h3>
+  <p><strong>A Governed AI Research System for Global Markets</strong></p>
+  <p>From market information to investment intelligence.</p>
   <p><em>Rules decide. AI explains. Humans decide.</em></p>
-  <p><strong><a href="https://pantheon-research.com/">Explore the live platform</a></strong> · <a href="https://github.com/0xjacobzhao-byte">Founder portfolio</a></p>
+  <p><a href="https://pantheon-research.com/"><strong>Live Platform</strong></a> · <a href="docs/architecture.md">Architecture</a> · <a href="docs/research-methodology.md">Research Methodology</a> · <a href="https://pantheon-research.com/connect/mcp">Connect AI</a></p>
 </div>
 
 > **Finalist — 2026 Global FinTech Hackcelerator, Singapore FinTech Festival**  
-> Selected for Julius Baer's challenge on private banking for digitally native high-net-worth clients. See the [official MAS announcement](https://www.mas.gov.sg/news/media-releases/2026/mas-announces-finalists-for-the-2026-global-fintech-hackcelerator-and-fintech-excellence-awards) and [Annex A finalist listing](https://www.mas.gov.sg/-/media/mas-media-library/news/media-releases/2026/annex-a---about-global-fintech-hackcelerator-2026.pdf).
+> Selected for Julius Baer's challenge on private banking for digitally native high-net-worth clients. [Official MAS announcement](https://www.mas.gov.sg/news/media-releases/2026/mas-announces-finalists-for-the-2026-global-fintech-hackcelerator-and-fintech-excellence-awards) · [Annex A finalist listing](https://www.mas.gov.sg/-/media/mas-media-library/news/media-releases/2026/annex-a---about-global-fintech-hackcelerator-2026.pdf)
 
 ## What we build
 
-Pantheon Research is a live AI-native investment research platform. It integrates governed market data, quantitative frameworks, evidence-grounded AI research and scientific validation, helping investment researchers make more disciplined, explainable assessments across asset classes.
+Investment researchers have access to abundant financial information, but a defensible investment view requires more than aggregating data or asking a language model for a recommendation. Market context, business quality, valuation, timing, evidence reliability and research uncertainty have to be considered together.
 
-| Research domain | Focus |
+Pantheon brings these into one AI-native research system. Domain-specific, reproducible frameworks turn governed evidence into research assessments; AI examines qualitative factors and contradictions; the investor or adviser retains the investment decision.
+
+Built in Singapore for independent investors, professional research teams and wealth management workflows.
+
+## One research system, four domains
+
+| Research domain | Research frameworks & outputs |
 | --- | --- |
-| Global Macro | Growth and inflation regimes, liquidity, credit and risk |
-| Equities | US, HK, CN and SG research, valuation, quality, timing and narrative |
-| Digital Assets | Bitcoin cycles, Ethereum valuation and crypto market structure |
-| FICC | Fixed income, credit, FX and commodities |
-| Portfolio & Strategy | Portfolio intelligence, cross-asset synthesis and strategy research |
+| **[Global Macro](https://pantheon-research.com/macro)** | Growth and inflation regimes, liquidity and credit stress; macro risk and cross-asset context |
+| **[Equity](https://pantheon-research.com/equity)** | Company quality, sector-aware fair value, trend and timing, narrative research, AI research and Guru Council |
+| **[FICC](https://pantheon-research.com/fi)** | Rates, credit, FX and commodities; economic states, supply and demand, conditional scenarios and cross-asset synthesis |
+| **[Digital Assets](https://pantheon-research.com/crypto)** | Bitcoin cycles and risk, Ethereum valuation, market structure, positioning and DeFi research |
 
-Research coverage and evidence readiness vary by asset. The platform distinguishes available evidence from missing, stale or insufficient evidence.
+Explore the live research surfaces:
 
-## Architecture
+- **Equities:** [United States](https://pantheon-research.com/stock) · [Hong Kong](https://pantheon-research.com/hk-stock) · [Mainland China](https://pantheon-research.com/cn-stock) · [Singapore & REITs](https://pantheon-research.com/sg-stock)
+- **FICC:** [Rates & Credit](https://pantheon-research.com/fi) · [FX](https://pantheon-research.com/forex) · [Commodities](https://pantheon-research.com/commodity)
+- **Digital Assets:** [Crypto Market](https://pantheon-research.com/crypto) · [Bitcoin](https://pantheon-research.com/bitcoin) · [Ethereum](https://pantheon-research.com/eth) · [DeFi](https://pantheon-research.com/defi)
 
-<img src="assets/architecture.webp" alt="Pantheon multi-asset research architecture and validation: evidence sources, governed data, research engines, intelligence, product delivery and validation" width="100%" />
+Research coverage and evidence depth vary by market, instrument and data availability. See the [research methodology](docs/research-methodology.md) for the distinct approaches.
 
-*Conceptual public architecture: the evidence-to-research workflow and strategy validation methodology, not a deployment topology or a claim of identical coverage across all markets.*
+## Ticker Research — from evidence to an investment view
 
-The platform's design combines:
+<a href="assets/research-framework.webp"><img src="assets/research-framework.webp" alt="Ticker Research: valuation, timing, AI research and Guru Council alongside Pantheon's four research domains" width="100%" /></a>
 
-- Governed data ingestion, normalization, freshness and source provenance.
-- Research engines using structured, reproducible frameworks and documented methodologies.
-- Evidence-grounded AI workflows, model comparison and research review.
-- Public research surfaces, alerts and agent-assisted investigation.
-- Historical backtesting, walk-forward evaluation and prospective validation where applicable.
+Ticker Research brings multiple lenses together around a company's dated financial and market evidence.
 
-A research conclusion is not a guarantee of investment performance. Validation remains evidence-specific and may support, reject or leave a hypothesis unresolved.
+| Lens | Question |
+| --- | --- |
+| **Company quality** | Is the business economically sound? What risks or evidence gaps matter? |
+| **Valuation** | Which methods fit the business model, and what fair-value range can the evidence support? |
+| **Timing** | What do trend, pullback and market structure imply about entry discipline? |
+| **AI Research** | What material qualitative risks, expectations or contradictions deserve investigation? |
+| **Guru Council** | How does the company look through different rule-based investment philosophies? |
 
-## Public product
+A bank, an S-REIT and a software company should not be assessed using one mechanical valuation multiple. Business quality and fair-value upside are also distinct from the timing of an investment.
 
-The live application is the authoritative entry point for current research features: [pantheon-research.com](https://pantheon-research.com/).
+Qualified fundamental, AI and Guru assessments can contribute to a canonical rating through a versioned deterministic decision policy. AI does not independently author that rating, set canonical fair value or execute trades. Incomplete evidence remains explicit; an absent component is not silently filled with a neutral score.
 
+Published research can include a rating, fair-value range, timing state, AI perspectives and evidence quality where supported by the underlying inputs.
 
-## Repository scope
+[Equity Opportunities](https://pantheon-research.com/equity/opportunities) · [Themes](https://pantheon-research.com/equity/themes) · [Research Monitor](https://pantheon-research.com/equity/monitor)
 
-This public repository is a product and architecture overview for investors, incubators and potential partners. It contains public-facing documentation and brand assets only. The proprietary application, data pipelines, models, algorithms and production configuration remain in a private repository. No license to proprietary source code is granted by this overview.
+## Research architecture
 
-**Founder:** Jacob Zhao · [LinkedIn](https://www.linkedin.com/in/zhaotaobo/) · [Founder portfolio](https://github.com/0xjacobzhao-byte)
+<a href="assets/architecture.webp"><img src="assets/architecture.webp" alt="Pantheon multi-asset research architecture: evidence sources, governed data, research engines, research intelligence, delivery and strategy validation" width="100%" /></a>
 
+The diagram describes the research-production and validation model, rather than a physical deployment topology or a uniform guarantee of coverage.
+
+| Layer | Responsibility |
+| --- | --- |
+| **Evidence sources** | Official economic releases, issuer filings, market observations, exchange and on-chain evidence |
+| **Governed data** | Provider integration, normalized observations, provenance, freshness, missingness and research-ready snapshots |
+| **Research engines** | Domain-specific valuation, regime, technical and risk frameworks |
+| **Research intelligence** | Deterministic research policies, evidence-grounded AI and rule-based investment lenses |
+| **Product surfaces** | Market dashboards, ticker research, published records, monitoring, agents and controlled integrations |
+
+Research operations connect these layers through model lifecycle, data quality, release authority and cost-aware execution. The public technical design is described in [Architecture & Data Contracts](docs/architecture.md).
+
+### Evidence-grounded AI
+
+Pantheon separates research computation from interpretation. Claude, ChatGPT and DeepSeek are examples of model families used for structured research; the active model and availability depend on market, evidence and configuration.
+
+- Research is anchored to dated evidence, with qualification and explicit publication rules.
+- Model comparison and disagreement can inform interpretation where available.
+- Recurring and event-driven refreshes operate independently of ordinary page reads.
+- Published views can be served from durable research results instead of regenerating an answer on each page visit.
+
+The value lies in the maintained evidence, domain models and decision policies, not in a single model provider.
+
+## Scientific research & validation
+
+The validity of an investment hypothesis is distinct from the availability of a software feature.
+
+1. **Historical backtesting** — evaluate defined hypotheses against historical data, benchmarks and applicable cost assumptions.
+2. **Walk-forward evaluation** — use time-ordered splits and holdout evidence to assess robustness.
+3. **Model freeze** — record the method and parameters before collecting confirmatory observations.
+4. **Prospective validation** — track subsequent outcomes separately from reconstructed backtests.
+
+Research can be supported, rejected or remain inconclusive. Evidence maturity, data rights and the nature of a test determine what can legitimately be claimed.
+
+[Public Research Record](https://pantheon-research.com/research-record) · [Record Methodology](https://pantheon-research.com/research-record/methodology) · [Scientific Research Design](docs/research-methodology.md#scientific-validation)
+
+## Research applications & integrations
+
+| Application | Capability / release scope |
+| --- | --- |
+| **Research Terminal** | Public dashboards and published research where available |
+| **Portfolio Intelligence** | Holdings, exposure, risk and allocation research — restricted access |
+| **Research Copilot & Agent** | Research Q&A, tool-assisted investigation and follow-ups — controlled by account and feature |
+| **Research Delivery** | Monitoring, research-change briefs and alerts — plan and channel dependent |
+| **Remote MCP** | Authorized read-only access to admitted research |
+
+[Research Delivery](https://pantheon-research.com/weekly) · [Connect AI](https://pantheon-research.com/connect/mcp)
+
+### Developer integration — Model Context Protocol
+
+External AI clients can connect through delegated authorization to read permitted, persisted research.
+
+| Research tool | Purpose |
+| --- | --- |
+| `pantheon_get_latest_module_state` | Latest admitted module research |
+| `pantheon_get_ticker_profile` | Canonical ticker research projection |
+| `pantheon_get_changes_since` | Comparison of the latest two persisted projections |
+| `pantheon_get_data_confidence` | Freshness, confidence and evidence gaps |
+
+The projection includes dated research and source references where permitted; unavailable coverage is explicit. It is not a raw market-data feed, arbitrary historical-query API or trading interface. See [Remote MCP architecture](docs/architecture.md#developer-integration).
+
+## Institutional solutions
+
+One governed research core can support multiple delivery models for professional investors, family offices, external asset managers and wealth management research teams.
+
+| Solution | Focus |
+| --- | --- |
+| Full platform | Multi-asset research workspace and investment intelligence |
+| Modular solutions | Asset-specific research and valuation capabilities |
+| Integration | Authorized research access and workflow adaptation |
+| Custom workflows | Scope-based research engagements and delivery design |
+
+Institutional customization is scoped with each partner. Restricted portfolio capabilities and proposed workflows are not represented as generally available institutional deployments.
+
+[Explore Institutional Solutions](https://pantheon-research.com/institutional)
+
+## Technology & documentation
+
+**Python · FastAPI · PostgreSQL · React · TypeScript · Vite · Vercel · Railway · Model Context Protocol**
+
+| Technical document | Contents |
+| --- | --- |
+| [Architecture & Data Contracts](docs/architecture.md) | Evidence lifecycle, research computation, AI authority, delivery and integration |
+| [Research Frameworks & Validation](docs/research-methodology.md) | Four-domain methodology, equity research walkthrough and scientific evidence |
+
+This is the public technical documentation and brand asset repository. The proprietary production application, algorithms, data pipelines, configuration and internal research evidence are maintained privately. No source-code license or data redistribution rights are granted by this overview.
+
+Pantheon is for research and decision support, not personalized investment advice. Predictive performance remains under validation; no guaranteed returns, validated alpha or autonomous live trading are claimed.
+
+---
+
+<div align="center">
+  <strong>Jacob Zhao · Founder · Singapore</strong>
+  <p><a href="https://pantheon-research.com/">Pantheon Research</a> · <a href="https://github.com/0xjacobzhao-byte">Founder portfolio</a> · <a href="https://www.linkedin.com/in/zhaotaobo/">LinkedIn</a></p>
+</div>
