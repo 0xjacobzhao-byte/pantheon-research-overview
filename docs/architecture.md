@@ -120,7 +120,7 @@ Start with the [Connect AI page](https://pantheon-research.com/connect/mcp) for 
 
 The main product uses a React/TypeScript/Vite frontend, a Python/FastAPI backend and PostgreSQL persistence. Vercel and Railway support the primary deployment path. Research API serving, scheduled processing and equity research work are separated by runtime responsibility. MCP extends the same research core rather than creating a second decision system.
 
-For the investment methods and evidence behind research conclusions, continue to [Research frameworks & validation](research-methodology.md).
+For the investment methods and evidence behind research conclusions, continue to [Research frameworks & validation](research-methodology.md) or the complete [Investment Research Methodology](methodology/README.md).
 
 ---
 

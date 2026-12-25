@@ -1,6 +1,10 @@
 # Research frameworks & validation
 
-[Overview](../README.md) · [Architecture](architecture.md) · [Live platform](https://pantheon-research.com/)
+[Overview](../README.md) · [Full methodology](methodology/README.md) · [Architecture](architecture.md) · [Live platform](https://pantheon-research.com/)
+
+> **This page is an introduction.** The complete public account is [Investment Research Methodology, Volume I, Version 1](methodology/README.md) (December 2026, evidence to 24 December 2026), also available as a [37-page PDF](https://github.com/0xjacobzhao-byte/pantheon-research-overview/releases/download/methodology-v1/Pantheon_Research_Methodology_Whitepaper_v1_public.pdf). Where this page is less detailed, the publication is the fuller statement of the method.
+>
+> Chapters: [Evidence](methodology/01-research-philosophy-and-evidence.md) · [Macro](methodology/02-global-macro.md) · [Equity](methodology/03-equity-research.md) · [AI and Guru Council](methodology/04-ai-and-investment-judgement.md) · [FICC](methodology/05-ficc-and-commodities.md) · [Digital assets](methodology/06-digital-assets.md) · [Cross-asset and portfolio](methodology/07-cross-asset-and-portfolio.md) · [Validation](methodology/08-scientific-validation.md) · [Research Agent and delivery](methodology/09-research-agent-and-delivery.md) · [Lessons](methodology/10-research-lessons.md) · [References](methodology/references.md)
 
 Pantheon uses one governed research core with distinct investment frameworks for global macro, equities, FICC and digital assets. The aim is a defensible research view: state the question, organize the relevant evidence, apply appropriate methods, explain uncertainty and preserve the distinction between research and an investment decision.
 
@@ -119,6 +123,6 @@ A research output is distinct from a portfolio decision, an order and a verified
 
 ---
 
-[Back to overview](../README.md) · [Public research methodology](https://pantheon-research.com/research-record/methodology)
+[Back to overview](../README.md) · [Full methodology, Volume I](methodology/README.md) · [Research Record methodology](https://pantheon-research.com/research-record/methodology)
 
 Research only, not personalized investment advice. Individual research conclusions have different evidence maturity and limitations. No validated alpha, guaranteed returns or universal asset coverage are claimed.
