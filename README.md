@@ -28,7 +28,7 @@ The complete public account of how Pantheon forms, values, challenges and tests 
 
 *Volume I · Version 1 · December 2026 · Evidence to 24 December 2026 · Ten chapters · 37-page PDF*
 
-**[Read the full methodology](docs/methodology/README.md)** · **[Download the whitepaper (PDF)](https://github.com/0xjacobzhao-byte/pantheon-research-overview/releases/download/methodology-v1/Pantheon_Research_Methodology_Whitepaper_v1_public.pdf)** · [Official GitHub Release](https://github.com/0xjacobzhao-byte/pantheon-research-overview/releases/tag/methodology-v1) · [Explore the Research Record](https://pantheon-research.com/research-record)
+**[Read the methodology online](https://pantheon-research.com/methodology)** · **[Download the whitepaper (PDF)](https://pantheon-research.com/methodology/Pantheon_Research_Methodology_Whitepaper_v1_public.pdf)** · [Complete GitHub documentation](docs/methodology/README.md) · [Explore the Research Record](https://pantheon-research.com/research-record)
 
 | If you are interested in | Start with |
 | --- | --- |
