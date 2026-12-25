@@ -53,7 +53,7 @@ Take a hypothetical portfolio with 38% in shares, 25% in government bonds, 15% i
 
 The calculation is standard [[1]](references.md#academic-research):
 
-$$\text{share of risk}_i=\frac{w_i\,\mathrm{Cov}(r_i,\,r_p)}{\mathrm{Var}(r_p)}$$ 
+$$\text{share of risk}_i=\frac{w_i\thinspace \mathrm{Cov}(r_i,\thinspace r_p)}{\mathrm{Var}(r_p)}$$ 
 
 where *w* is a weight, *r* a return and *p* the portfolio. On these assumptions volatility is 8.8% a year, and moving the Bitcoin holding to cash would reduce it to 7.2%. That does not say whether to sell. It tells the owner what the 5% costs in risk. Correlations also tend to rise in a crisis, so the calculation should be repeated under unpleasant assumptions.
 

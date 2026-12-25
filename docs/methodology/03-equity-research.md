@@ -92,7 +92,7 @@ When return on equity equals the required return, growth adds nothing and the co
 
 **Residual income.** Value is today's book value plus the present value of every future profit above the cost of equity [[7]](references.md#academic-research):
 
-$$V_0=B_0+\sum_{t=1}^{\infty}\frac{(ROE_t-k)\,B_{t-1}}{(1+k)^t}$$
+$$V_0=B_0+\sum_{t=1}^{\infty}\frac{(ROE_t-k)\thinspace B_{t-1}}{(1+k)^t}$$
 
 This is implemented for the three Singapore banks. It separates what a bank has from what it must go on achieving, and it obliges someone to decide how long *ROE* stays above *k*.
 
