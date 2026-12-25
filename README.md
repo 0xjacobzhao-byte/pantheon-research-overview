@@ -4,7 +4,7 @@
   <p><strong>A Governed AI Research System for Global Markets</strong></p>
   <p>From market information to investment intelligence.</p>
   <p><em>Rules decide. AI explains. Humans decide.</em></p>
-  <p><a href="https://pantheon-research.com/"><strong>Live Platform</strong></a> · <a href="docs/architecture.md">Architecture</a> · <a href="docs/research-methodology.md">Research Methodology</a> · <a href="https://pantheon-research.com/connect/mcp">Connect AI</a></p>
+  <p><a href="https://pantheon-research.com/"><strong>Live Platform</strong></a> · <a href="docs/architecture.md">Architecture</a> · <a href="docs/methodology/README.md">Research Methodology</a> · <a href="https://pantheon-research.com/connect/mcp">Connect AI</a></p>
 </div>
 
 > **Finalist — 2026 Global FinTech Hackcelerator, Singapore FinTech Festival**  
@@ -19,6 +19,28 @@ Investment researchers have access to abundant financial information, but a defe
 Pantheon brings these into one AI-native research system. Domain-specific, reproducible frameworks turn governed evidence into research assessments; AI examines qualitative factors and contradictions; the investor or adviser retains the investment decision.
 
 Built in Singapore for independent investors, professional research teams and wealth management workflows.
+
+## Investment Research Methodology
+
+**[Investment Research Methodology: An Evidence-Based Approach to Multi-Asset Investment Research](docs/methodology/README.md)**
+
+The complete public account of how Pantheon forms, values, challenges and tests research views across global macro, equities, FICC and digital assets, including the findings that were rejected and the questions that remain open.
+
+*Volume I · Version 1 · December 2026 · Evidence to 24 December 2026 · Ten chapters · 37-page PDF*
+
+**[Read the full methodology](docs/methodology/README.md)** · **[Download the whitepaper (PDF)](https://github.com/0xjacobzhao-byte/pantheon-research-overview/releases/download/methodology-v1/Pantheon_Research_Methodology_Whitepaper_v1_public.pdf)** · [Official GitHub Release](https://github.com/0xjacobzhao-byte/pantheon-research-overview/releases/tag/methodology-v1) · [Explore the Research Record](https://pantheon-research.com/research-record)
+
+| If you are interested in | Start with |
+| --- | --- |
+| Equity valuation | [How Pantheon calculates fair value](docs/methodology/03-equity-research.md#how-does-pantheon-calculate-fair-value) |
+| AI-assisted investment research | [AI Research and the Guru Council](docs/methodology/04-ai-and-investment-judgement.md) |
+| Commodity research | [How Pantheon reads sixteen commodity markets](docs/methodology/05-ficc-and-commodities.md#how-does-pantheon-read-sixteen-commodity-markets) |
+| Bitcoin research and Ethereum valuation | [Reading Bitcoin](docs/methodology/06-digital-assets.md#how-does-pantheon-read-bitcoin) · [What the Ether valuation uses](docs/methodology/06-digital-assets.md#what-does-the-ether-valuation-actually-use) |
+| Portfolio risk | [Why capital is a poor measure of risk](docs/methodology/07-cross-asset-and-portfolio.md#why-is-capital-a-poor-measure-of-risk) |
+| Scientific validation | [How ideas are tested, and usually rejected](docs/methodology/08-scientific-validation.md) |
+| Research Agent and MCP integration | [Research Agent and product delivery](docs/methodology/09-research-agent-and-delivery.md) · [MCP tools and data contracts](docs/architecture.md#developer-integration) |
+
+Suggested citation: Pantheon Research. *Investment Research Methodology*. Volume I, Version 1, December 2026.
 
 ## One research system, four domains
 
@@ -35,7 +57,7 @@ Explore the live research surfaces:
 - **FICC:** [Rates & Credit](https://pantheon-research.com/fi) · [FX](https://pantheon-research.com/forex) · [Commodities](https://pantheon-research.com/commodity)
 - **Digital Assets:** [Crypto Market](https://pantheon-research.com/crypto) · [Bitcoin](https://pantheon-research.com/bitcoin) · [Ethereum](https://pantheon-research.com/eth) · [DeFi](https://pantheon-research.com/defi)
 
-Research coverage and evidence depth vary by market, instrument and data availability. See the [research methodology](docs/research-methodology.md) for the distinct approaches.
+Research coverage and evidence depth vary by market, instrument and data availability. See the [introduction to the research frameworks](docs/research-methodology.md) for the distinct approaches.
 
 ## Ticker Research — from evidence to an investment view
 
@@ -146,9 +168,10 @@ Institutional customization is scoped with each partner. Restricted portfolio ca
 | Technical document | Contents |
 | --- | --- |
 | [Architecture & Data Contracts](docs/architecture.md) | Evidence lifecycle, research computation, AI authority, delivery and integration |
-| [Research Frameworks & Validation](docs/research-methodology.md) | Four-domain methodology, equity research walkthrough and scientific evidence |
+| [Research Frameworks & Validation](docs/research-methodology.md) | Introductory overview of the four domains, equity research walkthrough and scientific evidence |
+| [Investment Research Methodology, Volume I](docs/methodology/README.md) | Complete Version 1 publication: ten chapters, figures, references and evidence conventions |
 
-This is the public technical documentation and brand asset repository. The proprietary production application, algorithms, data pipelines, configuration and internal research evidence are maintained privately. No source-code license or data redistribution rights are granted by this overview.
+This is the public technical documentation and brand asset repository. The proprietary production application, algorithms, data pipelines, configuration and internal research evidence are maintained privately. No source-code license or data redistribution rights are granted by this overview. The Investment Research Methodology is a proprietary publication, not an open-source work; see its [copyright and important information](docs/methodology/README.md#important-information).
 
 Pantheon is for research and decision support, not personalized investment advice. Predictive performance remains under validation; no guaranteed returns, validated alpha or autonomous live trading are claimed.
 
