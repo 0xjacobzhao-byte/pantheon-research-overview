@@ -97,7 +97,7 @@ A comparison on real prices in which every decision is counted, fills are judged
 
 ## Read next
 
-[Bitcoin's 200-Day Moving Average](bitcoin-200-day-moving-average.md) applies the same idea to selling: compare a timing rule with simply holding less. [How Much Backtest History Is Enough?](how-much-backtest-history-is-enough.md) explains why a few weeks of good entries settle very little.
+[The Hardest Investment Decision Is When to Sell](when-to-sell-a-stock.md) puts the same kind of question to sales. [Bitcoin's 200-Day Moving Average](bitcoin-200-day-moving-average.md) compares a timing rule with simply holding less. [How Much Backtest History Is Enough?](how-much-backtest-history-is-enough.md) explains why a few weeks of good entries settle very little.
 
 ## References
 

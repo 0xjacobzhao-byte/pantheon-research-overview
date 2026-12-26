@@ -83,7 +83,7 @@ Rules differ, and a dividend policy means different things in different places.
 
 ## What this can and cannot tell you
 
-The framework is a way of finding out what a dividend rests on. **We have not shown that it predicts cuts, or that shares which pass it do better than others.** Some well-covered dividends are cut, when a board finds a better use for the money or takes on a large acquisition. Some badly covered ones survive for years.
+The framework is a way of finding out what a dividend rests on. **This note does not test whether it predicts cuts, or whether shares that pass it do better than others.** A [later note](covered-dividends-that-get-cut.md) compares cash cover with the cuts that followed in US records. Some well-covered dividends are cut, when a board finds a better use for the money or takes on a large acquisition. Some badly covered ones survive for years.
 
 A low yield is not a virtue either, and a very high one is not proof of trouble. The market is sometimes too gloomy. The purpose of the work is to discover *what you would have to believe*. With Alder, that business carries on roughly as before. With Birch, that something changes before the lenders lose patience.
 

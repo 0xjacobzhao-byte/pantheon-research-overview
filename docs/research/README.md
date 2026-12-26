@@ -4,7 +4,20 @@
 
 Short research notes for people who make or question investment decisions. Some report our own tests, including the ones that went against us. Others explain a method with invented numbers that you can check by hand.
 
-Start with [the 5.6-point backtest illusion](backtest-survivorship-and-look-ahead-bias.md) if you invest, or with [verifying AI research](how-to-verify-ai-financial-research.md) if you use an AI assistant.
+New here? Start with one of these:
+
+- [How to Find a Winning Trading Strategy in a Market With No Alpha](winning-strategy-no-alpha.md), if anyone has ever shown you a backtest.
+- [The Hardest Investment Decision Is When to Sell](when-to-sell-a-stock.md), if you own shares.
+- [Can AI Financial Research Be Trusted?](how-to-verify-ai-financial-research.md), if you use an AI assistant.
+
+## Find a note by topic
+
+- **Strategy validation and AI:** [Backtests that win by luck](winning-strategy-no-alpha.md) · [The backtest illusion](backtest-survivorship-and-look-ahead-bias.md) · [How much history](how-much-backtest-history-is-enough.md) · [85 research claims](what-we-learned-from-85-research-claims.md) · [Checking AI research](how-to-verify-ai-financial-research.md)
+- **Equities and fundamental analysis:** [Avoiding bad companies](cost-of-avoiding-bad-companies.md) · [Missing loss years](missing-loss-years-in-business-quality.md) · [Good earnings, falling price](good-earnings-falling-stock-price.md)
+- **Portfolio decisions and execution:** [When to sell](when-to-sell-a-stock.md) · [Alpha after trading costs](how-much-alpha-survives-trading-costs.md) · [Rating changes](trading-on-rating-changes.md) · [Waiting for a better entry](waiting-for-a-better-entry.md)
+- **Macro, currencies and commodities:** [Gold and interest rates](gold-and-interest-rates.md) · [Currency forecasts](currency-forecasts-versus-no-change.md) · [Cheap oil](oil-price-mean-reversion.md) · [Low oil inventories](oil-inventories-and-future-prices.md)
+- **Digital assets:** [Bitcoin's 200-day average](bitcoin-200-day-moving-average.md) · [The Bitcoin halving](bitcoin-halving-cycles.md)
+- **Income and real estate:** [A 7% dividend yield](how-to-read-a-dividend-yield.md) · [Covered dividends that get cut](covered-dividends-that-get-cut.md) · [Cash or bonds](when-cash-pays-more-than-bonds.md) · [Singapore REITs](how-to-analyse-a-singapore-reit.md)
 
 ## The notes
 
@@ -72,11 +85,35 @@ Start with [the 5.6-point backtest illusion](backtest-survivorship-and-look-ahea
 *Can three cycles prove a calendar?* No. In invented histories with no cycle in them, a search through 175 calendars nearly always found one that had been right three times.<br>
 <sub>Calculation and synthetic demonstration</sub>
 
+**17 · [How to Find a Winning Trading Strategy in a Market With No Alpha](winning-strategy-no-alpha.md)**<br>
+*Can a careful search still find nothing but luck?* Yes. In simulated markets with no edge, a search that learned from its own backtests got a worthless rule past the usual correction 96% of the time. The checks that stop this also miss most weak edges.<br>
+<sub>Simulation</sub>
+
+**18 · [The Hardest Investment Decision Is When to Sell](when-to-sell-a-stock.md)**<br>
+*How do you know a selling rule works?* Not by counting good sales. In a simulated market with no pattern, a stop-loss was right on 62% of its sales and added nothing. Random sales were right as often.<br>
+<sub>Simulation with code to run, and one historical check</sub>
+
+**19 · [Why Companies With Fully Covered Dividends Still Cut Them](covered-dividends-that-get-cut.md)**<br>
+*Is a covered dividend safe?* Safer, but not safe. In our US records 3% were cut within two years, against 15% of uncovered ones. There are so many covered dividends that they still supplied about half of the cuts.<br>
+<sub>Reconstructed records, descriptive</sub>
+
+**20 · [Your Strategy Makes 3% Alpha. How Much Can You Actually Keep?](how-much-alpha-survives-trading-costs.md)**<br>
+*What is left after costs?* With an assumed 3-point advantage and 0.25% a trade, nothing is left if you hold for two months on average. Hold for a year and 2.5 points remain.<br>
+<sub>Worked example with code to run</sub>
+
+**21 · [Should You Trade Every Stock Rating Change?](trading-on-rating-changes.md)**<br>
+*Should you act at once or wait?* Compare what waiting saves in trades with how far the share may fall behind. Trading less is not a gain until that is counted.<br>
+<sub>Synthetic demonstration with code to run</sub>
+
+**22 · [The Cost of Avoiding Bad Companies](cost-of-avoiding-bad-companies.md)**<br>
+*Can avoiding failures cost you money?* It can, if the same rule removes the few big winners. In our US records the net effect was too small to tell.<br>
+<sub>Invented examples and historical simulation</sub>
+
 *Published 26 December 2026. Each note states the date of any evidence it uses.*
 
 ## Code you can run
 
-[Build the backtest illusion](backtest-survivorship-and-look-ahead-bias.md#you-can-build-the-illusion-in-thirty-lines) · [Check an AI answer against its source](how-to-verify-ai-financial-research.md#run-the-check-yourself) · [Work out how much history you need](how-much-backtest-history-is-enough.md#try-your-own-numbers) · [Test the cost of waiting for a dip](waiting-for-a-better-entry.md#check-your-own-rule)
+[Build the backtest illusion](backtest-survivorship-and-look-ahead-bias.md#you-can-build-the-illusion-in-thirty-lines) · [Check an AI answer against its source](how-to-verify-ai-financial-research.md#run-the-check-yourself) · [Work out how much history you need](how-much-backtest-history-is-enough.md#try-your-own-numbers) · [Test the cost of waiting for a dip](waiting-for-a-better-entry.md#check-your-own-rule) · [See a stop-loss look right where nothing can be predicted](when-to-sell-a-stock.md#a-stop-loss-that-is-right-62-of-the-time) · [Tell a real dividend cut from a false one](covered-dividends-that-get-cut.md#first-what-is-a-cut) · [Subtract trading costs](how-much-alpha-survives-trading-costs.md#one-position-two-trades) · [Compare four ways to follow a rating](trading-on-rating-changes.md#check-the-arithmetic) · [Compare the average and the middle portfolio](cost-of-avoiding-bad-companies.md#the-average-investor-and-the-middle-one)
 
 ## How this fits with the rest of Pantheon
 
