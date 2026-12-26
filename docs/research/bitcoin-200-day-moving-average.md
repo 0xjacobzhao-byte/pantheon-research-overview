@@ -81,7 +81,7 @@ An investor who wants smaller losses should consider holding less before adoptin
 
 ## What would change our view
 
-The study was fixed in advance to end in December 2022. We have not measured this rule's results on later prices, for this note or before. Those years are not untouched, because other Pantheon research has used Bitcoin prices from them, so a later test would be informative without being pristine. Where the methodology calls these prices unopened, it means unopened for this rule. To count as timing, the rule would need to lose less than a constant mix of the same average size in several separate declines, and to do so whichever day the trade is placed.
+The study was fixed in advance to end in December 2022. We have not measured this rule's results on later prices, for this note or before. Those years are not untouched, because other Pantheon research has used Bitcoin prices from them, so a later test would be informative without being pristine. The methodology describes these prices as unopened for this rule only. To count as timing, the rule would need to lose less than a constant mix of the same average size in several separate declines, and to do so whichever day the trade is placed.
 
 *Correction, 26 December 2026. An earlier version of this note referred to results from a period before April 2018. They used price data licensed for non-commercial use, so the references have been withdrawn. The numbers and charts in this note are unchanged.*
 

@@ -58,13 +58,13 @@ Natural gas nearly produced the opposite mistake. A first test found that *high*
 
 ## What drives precious and industrial metals?
 
-**Gold** has to persuade holders of a very large existing stock to go on holding. One thing they give up is the real yield on a safe bond. Before March 2022 a one-point rise in the ten-year real yield went with a fall of about 10% in the same month. Since then the estimate has been about 3%, and it cannot be distinguished from zero.
+**Gold** has to persuade holders of a very large existing stock to go on holding. One thing they give up is the real yield on a safe bond. Before March 2022, with the dollar held fixed, a one-point rise in the ten-year real yield went with a fall of about 10% in the same month. Since then the estimate is about 3%, not distinguishable from zero.
 
-![Interval chart of the response of gold to a one-point rise in real yields. Monthly estimates shrink from −9.8% to −2.9% and −0.4%; the two-day estimate around Federal Reserve announcements is −10.1%.](assets/gold-real-yields.png)
+![Interval chart of the response of gold to a one-point rise in real yields. With the dollar held fixed, monthly estimates shrink from −9.8% to −2.9% and −0.4%; the two-day estimate around Federal Reserve announcements is −10.1%.](assets/gold-real-yields.png)
 
-*Figure 5.3. The link between gold and real yields depends on the horizon. Announcement study: 179 announcement days and 173 comparison days. Source: Pantheon analysis. Real yields: United States Treasury [[29]](references.md#official-data-and-public-datasets). Monthly gold: World Bank averages [[31]](references.md#official-data-and-public-datasets). Daily gold: a commercial price series, not reproduced. Announcement dates: Bauer and Swanson [[33]](references.md#official-data-and-public-datasets).*
+*Figure 5.3. The link between gold and real yields depends on the horizon. Announcement study: 179 announcement days and 173 comparison days. Source: Pantheon analysis. Real yields: United States Treasury [[29]](references.md#official-data-and-public-datasets). Monthly gold: World Bank averages [[31]](references.md#official-data-and-public-datasets). Daily gold: a commercial price series, not reproduced. Announcement dates: Bauer and Swanson [[33]](references.md#official-data-and-public-datasets). Monthly estimates hold the dollar fixed.*
 
-Studying Federal Reserve announcements isolates interest-rate news [[16]](references.md#academic-research). Around them, from 2003 to 2023, gold still fell about 10% over two days for each one-point surprise, or about 2.5% for a quarter-point. A check on 15 announcements after March 2022 gave the same sign and a smaller response (−7.3%; −10.5 to −4.0). Over months, other forces have been larger. Gold rose 106% between March 2022 and November 2026, while the earlier relation implied a small fall. Central-bank buying is the popular explanation, but we have not been able to identify the cause.
+Studying Federal Reserve announcements isolates interest-rate news [[16]](references.md#academic-research). Around them, from 2003 to 2023, gold still fell about 10% over two days for each one-point surprise, or about 2.5% for a quarter-point. A check on 15 announcements after March 2022 gave the same sign and a smaller response (−7.3%; −10.5 to −4.0). Over months, other forces have been larger. Gold rose 106% from its February 2022 average to November 2026, while the earlier relation implied a small fall. Central-bank buying is the popular explanation, but we have not been able to identify the cause.
 
 **Silver** is often bought as an industrial metal. From 1975 to 2026 a 1% change in gold went with a 1.23% change in silver, and a 1% change in copper with a further 0.22%. In most months a holder of silver owned leveraged gold. **Platinum and palladium** are mined together, so a cost for either alone depends on how the joint cost is split, and none is published.
 
@@ -84,6 +84,8 @@ Studying Federal Reserve announcements isolates interest-rate news [[16]](refere
 | Gold reacts to interest-rate news | Yes, over two days | Supported |
 
 None of the ideas that survived tells an investor which way a price will go next.
+
+*Correction, December 2026. This chapter now states that its monthly gold estimates hold the dollar fixed, and that the 106% rise starts from the February 2022 average. The numbers are unchanged.*
 
 *Explore: [Rates and Credit](https://pantheon-research.com/fi) · [FX](https://pantheon-research.com/forex) · [Commodities](https://pantheon-research.com/commodity)*
 

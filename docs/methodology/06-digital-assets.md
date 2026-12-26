@@ -40,7 +40,7 @@ A familiar rule holds Bitcoin only when its price is above its 200-day average. 
 
 > **Finding: supported, with limits.** From April 2018 to December 2022 the rule lowered risk compared with a full holding. A constant holding of the same average size fell less, so a smaller holding would have protected at least as well. This does not show that the rule's timing was worthless, and one period cannot settle the question. The evidence rests on 28 trades, and in this period the rule failed its risk test at the latest of the five execution timings. We regard any return advantage as unproven.
 
-*Correction, December 2026. An earlier version of this finding also drew on a second, earlier period. That work used price data licensed for non-commercial use, so it has been withdrawn. The finding, including its statement on trading delays, now rests only on April 2018 to December 2022. The chart and its numbers are unchanged.*
+*Correction, December 2026. An earlier version of this finding also drew on a second, earlier period. That work used price data licensed for non-commercial use, so it has been withdrawn. The finding, including its statements on exposure and trading delays, now rests only on April 2018 to December 2022. The chart and its numbers are unchanged.*
 
 ## How does use of Ethereum become value?
 
