@@ -6,7 +6,7 @@ Short research notes for people who make or question investment decisions. Some 
 
 Start with [the 5.6-point backtest illusion](backtest-survivorship-and-look-ahead-bias.md) if you invest, or with [verifying AI research](how-to-verify-ai-financial-research.md) if you use an AI assistant.
 
-## The first eight
+## The notes
 
 **01 · [The 5.6-Point Backtest Illusion](backtest-survivorship-and-look-ahead-bias.md)**<br>
 *How can a backtest win with no strategy?* In a test from 2013, today's list of US companies beat about a thousand companies available at the time by 5.6 points a year. Keeping only the companies that survived added 0.9.<br>
@@ -40,11 +40,43 @@ Start with [the 5.6-point backtest illusion](backtest-survivorship-and-look-ahea
 *What do higher rates do to a property trust?* In our invented example, refinancing at 4.5% instead of 3% cuts the distribution by 16% with every tenant in place.<br>
 <sub>Framework with an invented trust</sub>
 
+**09 · [When Good Earnings Meet a Falling Stock Price](good-earnings-falling-stock-price.md)**<br>
+*Are improving companies with weak shares a bargain?* Not in our test of large US companies. They trailed by 2.7 points a year, and by 0.8 against companies with a similar past price change. Neither gap is statistically established.<br>
+<sub>Historical simulation</sub>
+
+**10 · [When Cash Pays More Than Bonds](when-cash-pays-more-than-bonds.md)**<br>
+*Is a 5% deposit better than a 4% bond?* It depends on when you need the money. Over one year, a fall of 0.27 of a point in the bond's yield is enough to make them equal.<br>
+<sub>Worked example, with one check on US yields</sub>
+
+**11 · [Can Currency Models Beat a No-Change Forecast?](currency-forecasts-versus-no-change.md)**<br>
+*Can a model say where a currency will be?* None of six models improved reliably on forecasting no change. Five of them looked good against an easier rival.<br>
+<sub>Historical simulation</sub>
+
+**12 · [The Hidden Bias in Measuring Business Quality](missing-loss-years-in-business-quality.md)**<br>
+*What is missing from an average return on capital?* Sometimes the loss years. In our invented company, leaving them out turns 6% into 18%.<br>
+<sub>Synthetic demonstration, with a correction to our own study</sub>
+
+**13 · [Is Waiting for a Better Entry Worth It?](waiting-for-a-better-entry.md)**<br>
+*Should you bid below the market and wait?* Only with a reason to expect a dip. In a simulated market with no trend, the average price paid was the same for every bid.<br>
+<sub>Synthetic demonstration with code to run</sub>
+
+**14 · [Does Cheap Oil Have to Get Expensive Again?](oil-price-mean-reversion.md)**<br>
+*Does a price below its average have to recover?* We found no evidence of it in 35 years of Brent crude beyond what chance produces. The test was weak, so that does not settle the matter.<br>
+<sub>Empirical estimate and synthetic demonstration</sub>
+
+**15 · [Why Low Inventories Do Not Guarantee Higher Prices](oil-inventories-and-future-prices.md)**<br>
+*Does scarce oil mean a rising price?* Low stocks go with a high price today. They gave no reliable sign of what a futures position would earn over the next three months.<br>
+<sub>Empirical estimate and synthetic demonstration</sub>
+
+**16 · [Does the Bitcoin Halving Really Predict Returns?](bitcoin-halving-cycles.md)**<br>
+*Can three cycles prove a calendar?* No. In invented histories with no cycle in them, a search through 175 calendars nearly always found one that had been right three times.<br>
+<sub>Calculation and synthetic demonstration</sub>
+
 *Published 26 December 2026. Each note states the date of any evidence it uses.*
 
 ## Code you can run
 
-[Build the backtest illusion](backtest-survivorship-and-look-ahead-bias.md#you-can-build-the-illusion-in-thirty-lines) · [Check an AI answer against its source](how-to-verify-ai-financial-research.md#run-the-check-yourself) · [Work out how much history you need](how-much-backtest-history-is-enough.md#try-your-own-numbers)
+[Build the backtest illusion](backtest-survivorship-and-look-ahead-bias.md#you-can-build-the-illusion-in-thirty-lines) · [Check an AI answer against its source](how-to-verify-ai-financial-research.md#run-the-check-yourself) · [Work out how much history you need](how-much-backtest-history-is-enough.md#try-your-own-numbers) · [Test the cost of waiting for a dip](waiting-for-a-better-entry.md#check-your-own-rule)
 
 ## How this fits with the rest of Pantheon
 

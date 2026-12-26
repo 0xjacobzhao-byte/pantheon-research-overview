@@ -46,9 +46,10 @@ Suggested citation: Pantheon Research. *Investment Research Methodology*. Volume
 
 **[Pantheon Open Research](docs/research/README.md)** is a series of short notes, each on one investment question, including results that went against us. The notes are free to read. They are not open-source.
 
-- **Testing strategies:** [The 5.6-Point Backtest Illusion](docs/research/backtest-survivorship-and-look-ahead-bias.md) · [How Much Backtest History Is Enough?](docs/research/how-much-backtest-history-is-enough.md) · [What We Learned from 85 Investment Research Claims](docs/research/what-we-learned-from-85-research-claims.md)
-- **Bitcoin and gold:** [Bitcoin's 200-Day Moving Average](docs/research/bitcoin-200-day-moving-average.md) · [Why Did Gold Rise While Real Interest Rates Rose?](docs/research/gold-and-interest-rates.md)
-- **Dividends and property trusts:** [A 7% Dividend Yield Can Mean Two Very Different Things](docs/research/how-to-read-a-dividend-yield.md) · [How to Analyse a Singapore REIT](docs/research/how-to-analyse-a-singapore-reit.md)
+- **Testing strategies:** [The 5.6-Point Backtest Illusion](docs/research/backtest-survivorship-and-look-ahead-bias.md) · [How Much Backtest History Is Enough?](docs/research/how-much-backtest-history-is-enough.md) · [What We Learned from 85 Investment Research Claims](docs/research/what-we-learned-from-85-research-claims.md) · [When Good Earnings Meet a Falling Stock Price](docs/research/good-earnings-falling-stock-price.md) · [Is Waiting for a Better Entry Worth It?](docs/research/waiting-for-a-better-entry.md)
+- **Bitcoin and gold:** [Bitcoin's 200-Day Moving Average](docs/research/bitcoin-200-day-moving-average.md) · [Why Did Gold Rise While Real Interest Rates Rose?](docs/research/gold-and-interest-rates.md) · [Does the Bitcoin Halving Really Predict Returns?](docs/research/bitcoin-halving-cycles.md)
+- **Companies, dividends and property trusts:** [A 7% Dividend Yield Can Mean Two Very Different Things](docs/research/how-to-read-a-dividend-yield.md) · [How to Analyse a Singapore REIT](docs/research/how-to-analyse-a-singapore-reit.md) · [The Hidden Bias in Measuring Business Quality](docs/research/missing-loss-years-in-business-quality.md)
+- **Bonds, currencies and oil:** [When Cash Pays More Than Bonds](docs/research/when-cash-pays-more-than-bonds.md) · [Can Currency Models Beat a No-Change Forecast?](docs/research/currency-forecasts-versus-no-change.md) · [Does Cheap Oil Have to Get Expensive Again?](docs/research/oil-price-mean-reversion.md) · [Why Low Inventories Do Not Guarantee Higher Prices](docs/research/oil-inventories-and-future-prices.md)
 - **Using AI:** [Can AI Financial Research Be Trusted?](docs/research/how-to-verify-ai-financial-research.md)
 
 | Where to go | What it is |
@@ -187,7 +188,7 @@ Institutional customization is scoped with each partner. Restricted portfolio ca
 | [Architecture & Data Contracts](docs/architecture.md) | Evidence lifecycle, research computation, AI authority, delivery and integration |
 | [Research Frameworks & Validation](docs/research-methodology.md) | Introductory overview of the four domains, equity research walkthrough and scientific evidence |
 | [Investment Research Methodology, Volume I](docs/methodology/README.md) | Complete Version 1 publication: ten chapters, figures, references and evidence conventions |
-| [Pantheon Open Research](docs/research/README.md) | Eight research notes on backtesting, Bitcoin, AI verification, gold, dividends and Singapore REITs |
+| [Pantheon Open Research](docs/research/README.md) | Sixteen research notes on backtesting, company accounts, bonds, currencies, oil, gold, Bitcoin, dividends, Singapore REITs and AI verification |
 
 This is the public technical documentation and brand asset repository. The proprietary production application, algorithms, data pipelines, configuration and internal research evidence are maintained privately. No source-code license or data redistribution rights are granted by this overview. The Investment Research Methodology and Pantheon Open Research are proprietary publications, not open-source works; see the copyright and important information for the [methodology](docs/methodology/README.md#important-information) and for [Open Research](docs/research/README.md#important-information).
 
