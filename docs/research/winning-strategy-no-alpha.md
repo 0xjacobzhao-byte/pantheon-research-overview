@@ -2,7 +2,7 @@
 
 **Search hard enough and pure noise starts to look brilliant. Counting your attempts may not save you.**
 
-*[Pantheon Open Research](README.md) · OR-17 · 26 December 2026 · Invented markets, no market data used · Simulation*
+*[Pantheon Open Research](README.md) · OR-17 · 26 December 2026 · Invented markets, no market data used · Simulation, with a smaller version to run*
 
 We built a market with no alpha, meaning no advantage for anyone to find. Weekly returns were pure noise, and none of the twenty signals beside them predicted anything. Then a simple program tested 1,000 trading rules, learning from its best ones as it went.
 
@@ -71,6 +71,10 @@ In a separate, small demonstration we gave twelve AI agents one market and 40 ba
 5. **Expect to be disappointed.** In our markets with a real edge, the winner's backtest overstated the truth seven to eight times over.
 
 If someone shows you a strategy, ask: *what does your process find when there is nothing to find?*
+
+## Run it yourself
+
+The [interactive experiment](https://0xjacobzhao-byte.github.io/pantheon-research-lab/false-alpha/) runs a smaller version of this study in your browser, and [one Python file](https://github.com/0xjacobzhao-byte/pantheon-research-lab/blob/main/examples/false_alpha.py) does the same on your computer. Both use fewer markets and fewer scrambled histories than we did, so their percentages may differ from the ones in this note. The code in the Lab has its own Apache-2.0 licence, which does not cover this note or its figures.
 
 ## What this does not show
 
