@@ -91,7 +91,7 @@ Nothing would change the arithmetic. On the signal, our view would move if holdi
 
 ## Read next
 
-[Why Did Gold Rise While Real Interest Rates Rose?](gold-and-interest-rates.md) shows how the answer to a question about yields can change with the horizon. [How to Analyse a Singapore REIT](how-to-analyse-a-singapore-reit.md) follows higher rates through to a distribution. Treasury research is in [Chapter 5 of the methodology](../methodology/05-ficc-and-commodities.md).
+[What Interest Rate Is Hidden in Four Options?](interest-rate-hidden-in-options.md) finds a borrowing rate in option prices. [Why Did Gold Rise While Real Interest Rates Rose?](gold-and-interest-rates.md) shows how the answer to a question about yields can change with the horizon. [How to Analyse a Singapore REIT](how-to-analyse-a-singapore-reit.md) follows higher rates through to a distribution. Treasury research is in [Chapter 5 of the methodology](../methodology/05-ficc-and-commodities.md).
 
 ## References
 

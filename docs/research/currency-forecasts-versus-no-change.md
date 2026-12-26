@@ -78,7 +78,7 @@ A model fixed in advance that beats no change at two or more horizons, in both h
 
 ## Read next
 
-[Why Did Gold Rise While Real Interest Rates Rose?](gold-and-interest-rates.md) is another case where an economic relation is real over one horizon and unhelpful over another. [How Much Backtest History Is Enough?](how-much-backtest-history-is-enough.md) explains why eleven separate periods settle so little.
+[Where Does the Higher Foreign Yield Go?](where-the-foreign-yield-goes.md) follows a foreign deposit once the currency is hedged. [Why Did Gold Rise While Real Interest Rates Rose?](gold-and-interest-rates.md) is another case where an economic relation is real over one horizon and unhelpful over another. [How Much Backtest History Is Enough?](how-much-backtest-history-is-enough.md) explains why eleven separate periods settle so little.
 
 ## References
 
