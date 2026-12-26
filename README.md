@@ -4,7 +4,7 @@
   <p><strong>A Governed AI Research System for Global Markets</strong></p>
   <p>From market information to investment intelligence.</p>
   <p><em>Rules decide. AI explains. Humans decide.</em></p>
-  <p><a href="https://pantheon-research.com/"><strong>Live Platform</strong></a> · <a href="docs/architecture.md">Architecture</a> · <a href="docs/methodology/README.md">Research Methodology</a> · <a href="https://pantheon-research.com/connect/mcp">Connect AI</a></p>
+  <p><a href="https://pantheon-research.com/"><strong>Live Platform</strong></a> · <a href="docs/architecture.md">Architecture</a> · <a href="docs/methodology/README.md">Research Methodology</a> · <a href="docs/research/README.md">Open Research</a> · <a href="https://pantheon-research.com/connect/mcp">Connect AI</a></p>
 </div>
 
 > **Finalist — 2026 Global FinTech Hackcelerator, Singapore FinTech Festival**  
@@ -41,6 +41,23 @@ The complete public account of how Pantheon forms, values, challenges and tests 
 | Research Agent and MCP integration | [Research Agent and product delivery](docs/methodology/09-research-agent-and-delivery.md) · [MCP tools and data contracts](docs/architecture.md#developer-integration) |
 
 Suggested citation: Pantheon Research. *Investment Research Methodology*. Volume I, Version 1, December 2026.
+
+## Open Research
+
+**[Pantheon Open Research](docs/research/README.md)** is a series of short notes, each on one investment question, including results that went against us. The notes are free to read. They are not open-source.
+
+- **Testing strategies:** [The 5.6-Point Backtest Illusion](docs/research/backtest-survivorship-and-look-ahead-bias.md) · [How Much Backtest History Is Enough?](docs/research/how-much-backtest-history-is-enough.md) · [What We Learned from 85 Investment Research Claims](docs/research/what-we-learned-from-85-research-claims.md)
+- **Bitcoin and gold:** [Bitcoin's 200-Day Moving Average](docs/research/bitcoin-200-day-moving-average.md) · [Why Did Gold Rise While Real Interest Rates Rose?](docs/research/gold-and-interest-rates.md)
+- **Dividends and property trusts:** [A 7% Dividend Yield Can Mean Two Very Different Things](docs/research/how-to-read-a-dividend-yield.md) · [How to Analyse a Singapore REIT](docs/research/how-to-analyse-a-singapore-reit.md)
+- **Using AI:** [Can AI Financial Research Be Trusted?](docs/research/how-to-verify-ai-financial-research.md)
+
+| Where to go | What it is |
+| --- | --- |
+| [Platform](https://pantheon-research.com/) | Current research on markets and companies |
+| [Methodology](docs/methodology/README.md) | How that research is done |
+| [Open Research](docs/research/README.md) | Notes on single questions |
+| [Pantheon Research Lab](https://github.com/0xjacobzhao-byte/pantheon-research-lab) | Open-source software that checks numbers and quotations against a source, and compares AI answers on the same evidence |
+| [Verification Skill](https://github.com/0xjacobzhao-byte/pantheon-research-lab/blob/main/skills/financial-claim-verification/SKILL.md) | A free instruction file that gives an AI assistant a similar checking routine |
 
 ## One research system, four domains
 
@@ -170,8 +187,9 @@ Institutional customization is scoped with each partner. Restricted portfolio ca
 | [Architecture & Data Contracts](docs/architecture.md) | Evidence lifecycle, research computation, AI authority, delivery and integration |
 | [Research Frameworks & Validation](docs/research-methodology.md) | Introductory overview of the four domains, equity research walkthrough and scientific evidence |
 | [Investment Research Methodology, Volume I](docs/methodology/README.md) | Complete Version 1 publication: ten chapters, figures, references and evidence conventions |
+| [Pantheon Open Research](docs/research/README.md) | Eight research notes on backtesting, Bitcoin, AI verification, gold, dividends and Singapore REITs |
 
-This is the public technical documentation and brand asset repository. The proprietary production application, algorithms, data pipelines, configuration and internal research evidence are maintained privately. No source-code license or data redistribution rights are granted by this overview. The Investment Research Methodology is a proprietary publication, not an open-source work; see its [copyright and important information](docs/methodology/README.md#important-information).
+This is the public technical documentation and brand asset repository. The proprietary production application, algorithms, data pipelines, configuration and internal research evidence are maintained privately. No source-code license or data redistribution rights are granted by this overview. The Investment Research Methodology and Pantheon Open Research are proprietary publications, not open-source works; see the copyright and important information for the [methodology](docs/methodology/README.md#important-information) and for [Open Research](docs/research/README.md#important-information).
 
 Pantheon is for research and decision support, not personalized investment advice. Predictive performance remains under validation; no guaranteed returns, validated alpha or autonomous live trading are claimed.
 
