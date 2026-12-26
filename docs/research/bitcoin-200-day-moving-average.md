@@ -32,7 +32,7 @@ A 200-day moving average is the mean of the last 200 daily closing prices. It de
 
 The figure of 53% is the best of five. We repeated the simulation with the trade placed at each of five daily openings after the signal. The worst loss ranged from 53% to 72%. (One of the five, the very first opening, is a diagnostic only. It falls at almost the same moment as the closing price that creates the signal, so nobody could be sure of trading at it. The 53% figure uses the opening after that.)
 
-At 72%, the protection has almost gone, although only the day of the trade had changed. [Chapter 6](../methodology/06-digital-assets.md#did-a-trend-rule-reduce-bitcoin-risk) of our methodology reports that when trades were placed two or three days later than in the 53% version, the rule failed our own risk test, which covers more than this one period.
+At 72%, the protection has almost gone, although only the day of the trade had changed. That version traded three days later than the 53% one, and in this period it failed our own risk test.
 
 This is what a small number of decisions looks like from the inside. The rule made 28 trades in almost five years, or 14 round trips. A few of them carried the result, and shifting those few by a day or two moved it a long way. The order of the five results is not even tidy. A later trade was sometimes better than an earlier one, which no theory of trend-following predicts and which chance explains easily.
 
@@ -61,7 +61,7 @@ With *D* = 77% and *w* = 0.47 this gives about 50%, close to the simulated 47%. 
 
 ## What the evidence does not show
 
-**It does not show that the rule is useless.** Loss is one measure. Any return advantage of the rule in this window rests on the same handful of trades, and on a period that ends near a market low, which flatters any rule that was out at the time. We regard it as unproven, and our return figures for the rule have not been cleared for publication. Nor can one window settle the question of losses. [Chapter 6 of the methodology](../methodology/06-digital-assets.md#did-a-trend-rule-reduce-bitcoin-risk) mentions an earlier period with a different result.
+**It does not show that the rule is useless.** Loss is one measure. Any return advantage of the rule in this window rests on the same handful of trades, and on a period that ends near a market low, which flatters any rule that was out at the time. We regard it as unproven, and our return figures for the rule have not been cleared for publication. Nor can one window settle the question of losses. [Chapter 6 of the methodology](../methodology/06-digital-assets.md#did-a-trend-rule-reduce-bitcoin-risk) records the limits of the comparison.
 
 **It does not show that trend-following fails.** One asset, one rule and one complete bear market cannot settle a question that others have studied across dozens of markets.
 
@@ -82,6 +82,8 @@ An investor who wants smaller losses should consider holding less before adoptin
 ## What would change our view
 
 The study was fixed in advance to end in December 2022. We have not measured this rule's results on later prices, for this note or before. Those years are not untouched, because other Pantheon research has used Bitcoin prices from them, so a later test would be informative without being pristine. Where the methodology calls these prices unopened, it means unopened for this rule. To count as timing, the rule would need to lose less than a constant mix of the same average size in several separate declines, and to do so whichever day the trade is placed.
+
+*Correction, 26 December 2026. An earlier version of this note referred to results from a period before April 2018. They used price data licensed for non-commercial use, so the references have been withdrawn. The numbers and charts in this note are unchanged.*
 
 ## Read next
 
