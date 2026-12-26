@@ -115,7 +115,7 @@ If a coverage list saved in 2013 and never edited had also beaten the wider grou
 
 ## Read next
 
-[How much backtest history is enough?](how-much-backtest-history-is-enough.md) asks how long an honest test must run. [What we learned from 85 investment research claims](what-we-learned-from-85-research-claims.md) places this finding among the others. The shorter published account is in [Chapter 8 of the Investment Research Methodology](../methodology/08-scientific-validation.md). It describes the 0.9 as part of the 5.6. The two are better read as separate comparisons, as here.
+[How much backtest history is enough?](how-much-backtest-history-is-enough.md) asks how long an honest test must run. [What we learned from 85 investment research claims](what-we-learned-from-85-research-claims.md) places this finding among the others. The shorter published account is in [Chapter 8 of the Investment Research Methodology](../methodology/08-scientific-validation.md). An earlier version of that chapter described the 0.9 as part of the 5.6. It was corrected in December 2026 and now treats them as separate comparisons, as here.
 
 ## References
 

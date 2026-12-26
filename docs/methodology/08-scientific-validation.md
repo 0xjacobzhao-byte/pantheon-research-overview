@@ -20,7 +20,7 @@ On 24 December 2026 it held 85 research programmes and rules.
 
 *Figure 8.2. Research evidence inventory, 24 December 2026. The 28 other entries are exploratory (2), accumulating a forward record (6), untested (14) or blocked by missing data (6).*
 
-These are not 85 trading strategies, and the counts are not a success rate. *Supported* means that a claim passed its own test. All eight supported claims concern description, the size of moves, or the reduction of loss. None is a claim to beat a simple alternative.
+These are not 85 trading strategies, and the counts are not a success rate. *Supported* means that a claim passed its own test. All eight supported claims concern description, the size of moves, or the reduction of loss. None is a claim to beat a simple alternative. The counts are Pantheon's own and have not been audited.
 
 **Table 8.1.** Selected findings, and what would change them
 
@@ -28,7 +28,7 @@ These are not 85 trading strategies, and the counts are not a success rate. *Sup
 |---|---|---|---|
 | Does gold respond to interest-rate surprises? | Supported | Over two days; not over a month | Enough announcements since 2022 to show that the response has gone |
 | Does weak quality mark wider outcomes? | Supported, with limits | A warning of width, in both directions | Failure of the rebuilt label on new data |
-| Does a 200-day rule reduce Bitcoin's losses? | Supported, with limits | Against a full holding, not a smaller constant one | The prices kept unopened since 2023 |
+| Does a 200-day rule reduce Bitcoin's losses? | Supported, with limits | Against a full holding, not a smaller constant one | Prices since 2023, which have not been opened for this rule |
 | Can macro regimes set portfolio weights? | Rejected | Context only | A new rule, fixed first, that beats equal weights forward |
 | Does fair value rank American shares? | Insufficient | A structured estimate | Many more independent years |
 | Do published ratings lead to better returns? | Awaiting evidence | Early version rejected; first full year of the present one ends December 2027 | Several windows under an unchanged method |
@@ -37,7 +37,7 @@ These are not 85 trading strategies, and the counts are not a success rate. *Sup
 
 **The rule was not there when it mattered.** A macro allocation candidate had passed its performance tests. A coverage check then found that its signal was missing in 61 of the 260 months, including the whole of the 2008 crisis. The candidate was withdrawn, and a test now has to show that its signal existed when it was needed.
 
-**The list was drawn up afterwards.** We simulated the American shares that Pantheon covers now with no selection rule at all. The list alone added 5.6 percentage points a year. The disappearance of failed companies, the usual *survivorship bias* [[5]](references.md#academic-research), explained only 0.9 of that. The rest came from knowing which companies would later succeed.
+**The list was drawn up afterwards.** In a simulation with no selection rule, the American shares on Pantheon's list today beat a wider group, chosen as of each date, by 5.6 percentage points a year. In a separate test, keeping only companies that survived, the usual *survivorship bias* [[5]](references.md#academic-research), added 0.9. Hindsight in the list was the larger error.
 
 **Only the good days were counted.** A strategy based on earnings surprises appeared to earn more than 5% a year. It had been invested in about one week in eight, and its return had been annualised over those weeks alone. Over the whole period the return was slightly negative, and the claim was withdrawn.
 
@@ -50,6 +50,8 @@ Proof is slow. With a one-sided 5% test and an 80% chance of success, the years 
 ## Who decides?
 
 Under the present rules each change to a method needs a stated reason, a new version, a way back and approval by a named person. Some older components do not yet fully match their written rules, and this remains to be resolved. Approval rests with the founder, without an independent second approver. No Pantheon model has authority over money. Important results are rebuilt by a second reader with separate code. Most of these readers are AI systems in the same programme, and no external audit has yet been carried out.
+
+*Correction, December 2026. An earlier version of this chapter presented the 0.9 points as part of the 5.6. They come from separate comparisons. The Bitcoin prices since 2023 are now described as unopened for that rule only, and the evidence counts as unaudited. The numbers are unchanged.*
 
 *Explore: [Research Record](https://pantheon-research.com/research-record) · [Record methodology](https://pantheon-research.com/research-record/methodology)*
 
