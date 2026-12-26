@@ -87,7 +87,7 @@ New here? Start with one of these:
 
 **17 · [How to Find a Winning Trading Strategy in a Market With No Alpha](winning-strategy-no-alpha.md)**<br>
 *Can a careful search still find nothing but luck?* Yes. In simulated markets with no edge, a search that learned from its own backtests got a worthless rule past the usual correction 96% of the time. The checks that stop this also miss most weak edges.<br>
-<sub>Simulation</sub>
+<sub>Simulation, with a smaller version to run</sub>
 
 **18 · [The Hardest Investment Decision Is When to Sell](when-to-sell-a-stock.md)**<br>
 *How do you know a selling rule works?* Not by counting good sales. In a simulated market with no pattern, a stop-loss was right on 62% of its sales and added nothing. Random sales were right as often.<br>
@@ -113,7 +113,7 @@ New here? Start with one of these:
 
 ## Code you can run
 
-[Build the backtest illusion](backtest-survivorship-and-look-ahead-bias.md#you-can-build-the-illusion-in-thirty-lines) · [Check an AI answer against its source](how-to-verify-ai-financial-research.md#run-the-check-yourself) · [Work out how much history you need](how-much-backtest-history-is-enough.md#try-your-own-numbers) · [Test the cost of waiting for a dip](waiting-for-a-better-entry.md#check-your-own-rule) · [See a stop-loss look right where nothing can be predicted](when-to-sell-a-stock.md#a-stop-loss-that-is-right-62-of-the-time) · [Tell a real dividend cut from a false one](covered-dividends-that-get-cut.md#first-what-is-a-cut) · [Subtract trading costs](how-much-alpha-survives-trading-costs.md#one-position-two-trades) · [Compare four ways to follow a rating](trading-on-rating-changes.md#check-the-arithmetic) · [Compare the average and the middle portfolio](cost-of-avoiding-bad-companies.md#the-average-investor-and-the-middle-one)
+[Search for alpha where there is none](winning-strategy-no-alpha.md#run-it-yourself) · [Build the backtest illusion](backtest-survivorship-and-look-ahead-bias.md#you-can-build-the-illusion-in-thirty-lines) · [Check an AI answer against its source](how-to-verify-ai-financial-research.md#run-the-check-yourself) · [Work out how much history you need](how-much-backtest-history-is-enough.md#try-your-own-numbers) · [Test the cost of waiting for a dip](waiting-for-a-better-entry.md#check-your-own-rule) · [See a stop-loss look right where nothing can be predicted](when-to-sell-a-stock.md#a-stop-loss-that-is-right-62-of-the-time) · [Tell a real dividend cut from a false one](covered-dividends-that-get-cut.md#first-what-is-a-cut) · [Subtract trading costs](how-much-alpha-survives-trading-costs.md#one-position-two-trades) · [Compare four ways to follow a rating](trading-on-rating-changes.md#check-the-arithmetic) · [Compare the average and the middle portfolio](cost-of-avoiding-bad-companies.md#the-average-investor-and-the-middle-one)
 
 ## How this fits with the rest of Pantheon
 
