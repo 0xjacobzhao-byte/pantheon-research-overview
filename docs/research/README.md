@@ -12,9 +12,10 @@ New here? Start with one of these:
 
 ## Find a note by topic
 
-- **Strategy validation and AI:** [Backtests that win by luck](winning-strategy-no-alpha.md) · [The backtest illusion](backtest-survivorship-and-look-ahead-bias.md) · [How much history](how-much-backtest-history-is-enough.md) · [85 research claims](what-we-learned-from-85-research-claims.md) · [Checking AI research](how-to-verify-ai-financial-research.md)
+- **Strategy validation and AI:** [Backtests that win by luck](winning-strategy-no-alpha.md) · [Momentum or gold](did-momentum-work-or-was-it-gold.md) · [Overlapping backtests](overlapping-backtests.md) · [The backtest illusion](backtest-survivorship-and-look-ahead-bias.md) · [How much history](how-much-backtest-history-is-enough.md) · [85 research claims](what-we-learned-from-85-research-claims.md) · [Checking AI research](how-to-verify-ai-financial-research.md)
 - **Equities and fundamental analysis:** [Avoiding bad companies](cost-of-avoiding-bad-companies.md) · [Missing loss years](missing-loss-years-in-business-quality.md) · [Good earnings, falling price](good-earnings-falling-stock-price.md)
-- **Portfolio decisions and execution:** [When to sell](when-to-sell-a-stock.md) · [Alpha after trading costs](how-much-alpha-survives-trading-costs.md) · [Rating changes](trading-on-rating-changes.md) · [Waiting for a better entry](waiting-for-a-better-entry.md)
+- **Portfolio decisions and execution:** [When to sell](when-to-sell-a-stock.md) · [Cash for a crash](keeping-cash-for-a-crash.md) · [Alpha after trading costs](how-much-alpha-survives-trading-costs.md) · [Rating changes](trading-on-rating-changes.md) · [Waiting for a better entry](waiting-for-a-better-entry.md)
+- **Hedging, funding and options:** [A hedged trade that loses](how-a-hedged-trade-can-lose.md) · [The higher foreign yield](where-the-foreign-yield-goes.md) · [The rate hidden in options](interest-rate-hidden-in-options.md)
 - **Macro, currencies and commodities:** [Gold and interest rates](gold-and-interest-rates.md) · [Currency forecasts](currency-forecasts-versus-no-change.md) · [Cheap oil](oil-price-mean-reversion.md) · [Low oil inventories](oil-inventories-and-future-prices.md)
 - **Digital assets:** [Bitcoin's 200-day average](bitcoin-200-day-moving-average.md) · [The Bitcoin halving](bitcoin-halving-cycles.md)
 - **Income and real estate:** [A 7% dividend yield](how-to-read-a-dividend-yield.md) · [Covered dividends that get cut](covered-dividends-that-get-cut.md) · [Cash or bonds](when-cash-pays-more-than-bonds.md) · [Singapore REITs](how-to-analyse-a-singapore-reit.md)
@@ -109,11 +110,35 @@ New here? Start with one of these:
 *Can avoiding failures cost you money?* It can, if the same rule removes the few big winners. In our US records the net effect was too small to tell.<br>
 <sub>Invented examples and historical simulation</sub>
 
-*Published 26 December 2026. Each note states the date of any evidence it uses.*
+**23 · [Did Momentum Work, or Was It Gold?](did-momentum-work-or-was-it-gold.md)**<br>
+*What is behind a two-point lead?* In our test of one momentum rule, about half a point was left at equal risk. In a separate test without gold there was no lead.<br>
+<sub>Historical simulation</sub>
+
+**24 · [How Can a Hedged Trade Lose 17%?](how-a-hedged-trade-can-lose.md)**<br>
+*What can go wrong when both sides cancel out?* One side can be closed while the other stays open. In our invented example the price returns to where it began and the investor is down 17%.<br>
+<sub>Worked example with code to run</sub>
+
+**25 · [Does Keeping Cash for a Crash Pay?](keeping-cash-for-a-crash.md)**<br>
+*Should you hold a reserve to buy the next crash?* Over 92 years of US data the plan trailed full investment by 0.90 points a year. A fixed mix with the same average in shares did just as well.<br>
+<sub>Historical simulation, with a calculation to run</sub>
+
+**26 · [Where Does the Higher Foreign Yield Go?](where-the-foreign-yield-goes.md)**<br>
+*Can you keep a higher foreign interest rate without the currency risk?* Not at the price the two rates imply. In our invented example 5% abroad becomes 2% once hedged, and 1.8% after costs.<br>
+<sub>Worked example with code to run</sub>
+
+**27 · [What Interest Rate Is Hidden in Four Options?](interest-rate-hidden-in-options.md)**<br>
+*Can option prices tell you an interest rate?* Yes. Four options that always pay 100 together, bought for 99 with 91 days to run, imply about 4% a year. Costs of 0.25 cut that to 3%.<br>
+<sub>Worked example with code to run</sub>
+
+**28 · [How 25 Backtests Became 11 Years of Evidence](overlapping-backtests.md)**<br>
+*Do many starting dates mean much evidence?* No. Our 25 five-year tests covered 11 years. Counting each quarter once, as planned, cut one result from 1.3 points to 0.1.<br>
+<sub>Historical simulation, with a synthetic example to run</sub>
+
+*Notes 01 to 22 were published on 26 December 2026, and notes 23 to 28 on 27 December 2026. Each note states the date of any evidence it uses.*
 
 ## Code you can run
 
-[Search for alpha where there is none](winning-strategy-no-alpha.md#run-it-yourself) · [Build the backtest illusion](backtest-survivorship-and-look-ahead-bias.md#you-can-build-the-illusion-in-thirty-lines) · [Check an AI answer against its source](how-to-verify-ai-financial-research.md#run-the-check-yourself) · [Work out how much history you need](how-much-backtest-history-is-enough.md#try-your-own-numbers) · [Test the cost of waiting for a dip](waiting-for-a-better-entry.md#check-your-own-rule) · [See a stop-loss look right where nothing can be predicted](when-to-sell-a-stock.md#a-stop-loss-that-is-right-62-of-the-time) · [Tell a real dividend cut from a false one](covered-dividends-that-get-cut.md#first-what-is-a-cut) · [Subtract trading costs](how-much-alpha-survives-trading-costs.md#one-position-two-trades) · [Compare four ways to follow a rating](trading-on-rating-changes.md#check-the-arithmetic) · [Compare the average and the middle portfolio](cost-of-avoiding-bad-companies.md#the-average-investor-and-the-middle-one)
+[Search for alpha where there is none](winning-strategy-no-alpha.md#run-it-yourself) · [Build the backtest illusion](backtest-survivorship-and-look-ahead-bias.md#you-can-build-the-illusion-in-thirty-lines) · [Check an AI answer against its source](how-to-verify-ai-financial-research.md#run-the-check-yourself) · [Work out how much history you need](how-much-backtest-history-is-enough.md#try-your-own-numbers) · [Test the cost of waiting for a dip](waiting-for-a-better-entry.md#check-your-own-rule) · [See a stop-loss look right where nothing can be predicted](when-to-sell-a-stock.md#a-stop-loss-that-is-right-62-of-the-time) · [Tell a real dividend cut from a false one](covered-dividends-that-get-cut.md#first-what-is-a-cut) · [Subtract trading costs](how-much-alpha-survives-trading-costs.md#one-position-two-trades) · [Compare four ways to follow a rating](trading-on-rating-changes.md#check-the-arithmetic) · [Compare the average and the middle portfolio](cost-of-avoiding-bad-companies.md#the-average-investor-and-the-middle-one) · [Move the collateral and see who survives](how-a-hedged-trade-can-lose.md#the-same-money-kept-elsewhere) · [Work out how deep a crash must be](keeping-cash-for-a-crash.md#why-cheap-purchases-were-not-enough) · [Hedge a foreign deposit](where-the-foreign-yield-goes.md#then-come-the-costs) · [Turn an option price into a rate](interest-rate-hidden-in-options.md#from-a-price-to-a-rate) · [See the same returns give a gain or a loss](overlapping-backtests.md#some-quarters-count-twenty-times)
 
 ## How this fits with the rest of Pantheon
 
