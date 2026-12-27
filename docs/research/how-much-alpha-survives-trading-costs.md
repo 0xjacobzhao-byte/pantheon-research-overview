@@ -109,7 +109,7 @@ Measured costs well below the ones used here would shorten the break-even period
 
 ## Read next
 
-[Should You Trade Every Stock Rating Change?](trading-on-rating-changes.md) applies this arithmetic to one decision. [How Much Backtest History Is Enough?](how-much-backtest-history-is-enough.md) explains why the advantage is the hardest number to know.
+[How Much of Your Portfolio Actually Earns the Alpha?](portfolio-share-that-earns-alpha.md) follows what is left into the whole account. [Should You Trade Every Stock Rating Change?](trading-on-rating-changes.md) applies this arithmetic to one decision. [How Much Backtest History Is Enough?](how-much-backtest-history-is-enough.md) explains why the advantage is the hardest number to know.
 
 ## References
 

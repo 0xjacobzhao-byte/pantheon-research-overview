@@ -95,7 +95,7 @@ A correction that uses only the number of trials and still holds for a search th
 
 ## Read next
 
-[How Much Backtest History Is Enough?](how-much-backtest-history-is-enough.md) works out how long even one honest test must run. [What We Learned from 85 Investment Research Claims](what-we-learned-from-85-research-claims.md) shows what was left when we counted our own failures.
+[Can a Good Ranking Pick the Wrong Stocks?](good-ranking-wrong-stocks.md) shows how two models with the same ranking score can leave you with a gain or a loss. [How Much Backtest History Is Enough?](how-much-backtest-history-is-enough.md) works out how long even one honest test must run. [What We Learned from 85 Investment Research Claims](what-we-learned-from-85-research-claims.md) shows what was left when we counted our own failures.
 
 ## References
 
