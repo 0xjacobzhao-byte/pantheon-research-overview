@@ -10,6 +10,17 @@
 > **Finalist — 2026 Global FinTech Hackcelerator, Singapore FinTech Festival**  
 > Selected for Julius Baer's challenge on private banking for digitally native high-net-worth clients. [Official MAS announcement](https://www.mas.gov.sg/news/media-releases/2026/mas-announces-finalists-for-the-2026-global-fintech-hackcelerator-and-fintech-excellence-awards) · [Annex A finalist listing](https://www.mas.gov.sg/-/media/mas-media-library/news/media-releases/2026/annex-a---about-global-fintech-hackcelerator-2026.pdf)
 
+## [Pantheon Open Research](docs/research/README.md)
+
+**[Browse all 30 notes](docs/research/README.md#the-notes)** · [Explore by topic](docs/research/README.md#find-a-note-by-topic) · [Run the examples](docs/research/README.md#code-you-can-run)
+
+| Start here | Research question |
+| --- | --- |
+| Stock selection | [Can a good ranking pick the wrong stocks?](docs/research/good-ranking-wrong-stocks.md) |
+| Portfolio returns | [How much of your portfolio actually earns the alpha?](docs/research/portfolio-share-that-earns-alpha.md) |
+| Backtesting | [How can a winning strategy emerge in a market with no alpha?](docs/research/winning-strategy-no-alpha.md) |
+| AI verification | [Can AI financial research be trusted?](docs/research/how-to-verify-ai-financial-research.md) |
+
 **For developers** · [Pantheon Research Lab](https://github.com/0xjacobzhao-byte/pantheon-research-lab) offers open-source examples for comparing financial AI responses on shared evidence. The core research engines, proprietary models and production platform remain closed source.
 
 ## What we build
